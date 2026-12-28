@@ -1,0 +1,35 @@
+name: 推荐订阅源 (Recommend RSS Source)
+description: 向情报台（qingbao.cc）推荐高质量的公开 RSS 技术社区、媒体或官方博客
+title: "[Source] "
+labels: ["source-suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 站点名称
+      placeholder: 例如：阮一峰科技爱好者周刊 / 某官方工程博客
+    validations:
+      required: true
+  - type: input
+    id: rss_url
+    attributes:
+      label: 公开 RSS / Atom 订阅地址
+      placeholder: https://example.com/rss.xml
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属分类
+      options:
+        - 技术社区 / 论坛
+        - 科技媒体 / 快讯
+        - 官方博客 / 实验室
+        - 视频 / 播客
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由
+      description: 简要说明该源的内容特点、更新频率或语言（是否需要自动中译）

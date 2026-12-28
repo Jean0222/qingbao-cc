@@ -1,0 +1,22 @@
+name: 问题反馈与功能建议 (Feedback / Bug)
+description: 反馈 qingbao.cc 使用中的问题，或提出新的体验改进建议
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 使用设备 / 浏览器
+      options:
+        - iOS Safari / PWA
+        - Android Chrome / 浏览器
+        - 桌面端浏览器（macOS / Windows）
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 详细描述
+      placeholder: 请描述遇到的问题或希望新增的功能
+    validations:
+      required: true
